@@ -1,0 +1,201 @@
+{
+  "source": "HS2 FOI-26-6426, Annex A and response, 30 November 2026",
+  "timeZone": "Not confirmed by HS2; times displayed as supplied",
+  "locationMethod": "Illustrative chainage projection in British National Grid along existing provisional lines, anchored at western ward boundary intersection as a proxy for Kilburn Lane west. Northern line assigned Madeleine from Annex A date labels. Not surveyed crossing positions; duplicated Karen chainage retained.",
+  "records": [
+    {
+      "street": "Kilburn Lane (west)",
+      "machine": "Madeleine",
+      "chainage": 6856,
+      "arrival": "2026-07-22T11:00",
+      "departure": "2026-07-23T09:00",
+      "approximateCoordinates": [
+        51.5303834,
+        -0.2150887
+      ]
+    },
+    {
+      "street": "Kilburn Lane (west)",
+      "machine": "Karen",
+      "chainage": 6815,
+      "arrival": "2026-08-11T15:00",
+      "departure": "2026-08-12T22:30",
+      "approximateCoordinates": [
+        51.5301828,
+        -0.215105
+      ]
+    },
+    {
+      "street": "Oliphant Street",
+      "machine": "Madeleine",
+      "chainage": 6804,
+      "arrival": "2026-07-24T23:00",
+      "departure": "2026-07-25T22:00",
+      "approximateCoordinates": [
+        51.5305714,
+        -0.2144024
+      ]
+    },
+    {
+      "street": "Oliphant Street",
+      "machine": "Karen",
+      "chainage": 6763,
+      "arrival": "2026-08-14T09:00",
+      "departure": "2026-08-16T12:00",
+      "approximateCoordinates": [
+        51.53037,
+        -0.2144183
+      ]
+    },
+    {
+      "street": "Peach Road",
+      "machine": "Madeleine",
+      "chainage": 6750,
+      "arrival": "2026-07-26T21:00",
+      "departure": "2026-07-27T12:30",
+      "approximateCoordinates": [
+        51.5307693,
+        -0.2136917
+      ]
+    },
+    {
+      "street": "Peach Road",
+      "machine": "Karen",
+      "chainage": 6715,
+      "arrival": "2026-08-17T09:00",
+      "departure": "2026-08-19T03:00",
+      "approximateCoordinates": [
+        51.5305464,
+        -0.2137869
+      ]
+    },
+    {
+      "street": "Sixth Avenue",
+      "machine": "Madeleine",
+      "chainage": 6700,
+      "arrival": "2026-07-28T16:00",
+      "departure": "2026-07-31T04:00",
+      "approximateCoordinates": [
+        51.5309489,
+        -0.2130311
+      ]
+    },
+    {
+      "street": "Sixth Avenue",
+      "machine": "Karen",
+      "chainage": 6661,
+      "arrival": "2026-08-20T04:00",
+      "departure": "2026-08-21T01:30",
+      "approximateCoordinates": [
+        51.5307412,
+        -0.213074
+      ]
+    },
+    {
+      "street": "Fifth Avenue",
+      "machine": "Madeleine",
+      "chainage": 6529,
+      "arrival": "2026-08-06T00:00",
+      "departure": "2026-08-07T16:30",
+      "approximateCoordinates": [
+        51.5315653,
+        -0.2107733
+      ]
+    },
+    {
+      "street": "Fifth Avenue",
+      "machine": "Karen",
+      "chainage": 6505,
+      "arrival": "2026-08-26T16:30",
+      "departure": "2026-08-28T03:00",
+      "approximateCoordinates": [
+        51.5313036,
+        -0.2110143
+      ]
+    },
+    {
+      "street": "Beethoven Street",
+      "machine": "Madeleine",
+      "chainage": 6458,
+      "arrival": "2026-08-09T14:00",
+      "departure": "2026-08-10T14:30",
+      "approximateCoordinates": [
+        51.5318206,
+        -0.2098353
+      ]
+    },
+    {
+      "street": "Beethoven Street",
+      "machine": "Karen",
+      "chainage": 6405,
+      "arrival": "2026-08-31T10:00",
+      "departure": "2026-09-01T09:30",
+      "approximateCoordinates": [
+        51.5316631,
+        -0.2096932
+      ]
+    },
+    {
+      "street": "Herries Street",
+      "machine": "Madeleine",
+      "chainage": 6336,
+      "arrival": "2026-08-16T03:30",
+      "departure": "2026-08-24T17:30",
+      "approximateCoordinates": [
+        51.5322611,
+        -0.208225
+      ]
+    },
+    {
+      "street": "Herries Street",
+      "machine": "Karen",
+      "chainage": 6290,
+      "arrival": "2026-09-06T04:00",
+      "departure": "2026-09-07T21:30",
+      "approximateCoordinates": [
+        51.5320784,
+        -0.2081752
+      ]
+    },
+    {
+      "street": "Bravington Road",
+      "machine": "Madeleine",
+      "chainage": null,
+      "arrival": null,
+      "departure": null
+    },
+    {
+      "street": "Bravington Road",
+      "machine": "Karen",
+      "chainage": 6136,
+      "arrival": "2026-09-13T21:30",
+      "departure": "2026-09-14T20:30",
+      "approximateCoordinates": [
+        51.5326331,
+        -0.2061416
+      ]
+    },
+    {
+      "street": "Kilburn Lane (east)",
+      "machine": "Madeleine",
+      "chainage": 6277,
+      "arrival": "2026-08-26T12:00",
+      "departure": "2026-08-29T15:30",
+      "approximateCoordinates": [
+        51.5324725,
+        -0.207445
+      ]
+    },
+    {
+      "street": "Kilburn Lane (east)",
+      "machine": "Karen",
+      "chainage": 6136,
+      "arrival": "2026-09-13T22:30",
+      "departure": "2026-09-16T23:30",
+      "approximateCoordinates": [
+        51.5326331,
+        -0.2061416
+      ]
+    }
+  ]
+}

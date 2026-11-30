@@ -193,3 +193,17 @@ body:has(#propertyAnalysis[open]) main{height:65vh;min-height:500px;}
 .hs2-floating-hotspot-legend.hs2-combined-legend{width:260px;max-width:calc(100vw - 40px)}
 .hs2-combined-legend .hs2-density-gradient{background:linear-gradient(90deg,#d83431 0%,#28a659 50%,#1c72d2 100%)}
 .hs2-combined-legend .hs2-density-labels{font-size:10px;font-weight:650}
+
+/* Independent TBM timeline control */
+.hs2-tbm-panel{background:#fff;color:#172033;padding:9px 12px;border-radius:6px;box-shadow:0 1px 7px #0005;width:min(320px,70vw);max-height:48vh;overflow:auto;font:12px/1.35 system-ui,sans-serif;}
+.hs2-tbm-panel .tbm-collapse{float:right;width:24px;padding:1px;margin:0;background:#12345b;}
+.hs2-tbm-panel .tbm-date{font-size:16px;font-weight:700;margin-top:5px;}
+.hs2-tbm-panel input[type=range]{width:100%;margin:5px 0;}
+.hs2-tbm-panel .tbm-buttons,.hs2-tbm-panel .tbm-checks{display:flex;gap:5px;align-items:center;}
+.hs2-tbm-panel button{padding:4px;margin:0;font-size:11px;}
+.hs2-tbm-panel .tbm-checks label{margin:5px 0;font-size:12px;}
+.hs2-tbm-panel .tbm-status{font-weight:600;margin:4px 0;}
+.hs2-tbm-panel p{margin:4px 0;color:#53606c;}
+.hs2-tbm-panel .tbm-records{max-height:130px;overflow:auto;}
+.hs2-tbm-panel .tbm-record{display:block;text-align:left;background:#eef2f6;color:#172033;margin:3px 0;}
+.hs2-tbm-panel .tbm-record:disabled{opacity:.6;cursor:default;}
