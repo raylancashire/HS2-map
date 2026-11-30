@@ -214,3 +214,9 @@ body:has(#propertyAnalysis[open]) main{height:65vh;min-height:500px;}
 
 /* Allow selected street/date labels to wrap on narrow maps. */
 
+
+/* Optional permanent date labels on TBM markers; no additional map overlay. */
+.hs2-tbm-panel .tbm-date-switch{display:flex;align-items:center;gap:5px;margin:5px 0;font-size:12px;}
+.leaflet-tooltip.tbm-dot-date-label{font:600 10px/1.2 system-ui,sans-serif;padding:2px 4px;box-shadow:0 1px 2px #0002;pointer-events:none;white-space:nowrap;}
+.leaflet-tooltip.tbm-dot-date-madeleine{color:#007c91;border-color:#007c91;}
+.leaflet-tooltip.tbm-dot-date-karen{color:#812eb5;border-color:#812eb5;}
