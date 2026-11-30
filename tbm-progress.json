@@ -1,7 +1,7 @@
 {
   "source": "HS2 FOI-26-6426, Annex A and response, 30 November 2026",
   "timeZone": "Not confirmed by HS2; times displayed as supplied",
-  "locationMethod": "Illustrative chainage projection in British National Grid along existing provisional lines, anchored at western ward boundary intersection as a proxy for Kilburn Lane west. Northern line assigned Madeleine from Annex A date labels. Not surveyed crossing positions; duplicated Karen chainage retained.",
+  "locationMethod": "Street markers projected onto the nearest point of the assigned historical November 2013 reference line from previous provisional chainage positions. Madeleine uses northern HS1 LINK solely as a visual proxy; Karen uses southern HS2 DOWN MAIN. Neither is verified as-built. Page 1 diagram dots manually digitised and approximately registered along these same lines using shared arrival dates as anchors. Not surveyed positions; date labels only where readable; ambiguous 11/12 August retained together.",
   "records": [
     {
       "street": "Kilburn Lane (west)",
@@ -10,9 +10,12 @@
       "arrival": "2026-07-22T11:00",
       "departure": "2026-07-23T09:00",
       "approximateCoordinates": [
-        51.5303834,
-        -0.2150887
-      ]
+        51.53067175682971,
+        -0.21528113847143757
+      ],
+      "referenceDistance": 3087.285,
+      "previousOffsetMetres": 34.74,
+      "referenceLine": "HS1 LINK"
     },
     {
       "street": "Kilburn Lane (west)",
@@ -21,9 +24,12 @@
       "arrival": "2026-08-11T15:00",
       "departure": "2026-08-12T22:30",
       "approximateCoordinates": [
-        51.5301828,
-        -0.215105
-      ]
+        51.53050158553916,
+        -0.21531774034360315
+      ],
+      "referenceDistance": 3088.019,
+      "previousOffsetMetres": 38.41,
+      "referenceLine": "HS2 DOWN MAIN"
     },
     {
       "street": "Oliphant Street",
@@ -32,9 +38,12 @@
       "arrival": "2026-07-24T23:00",
       "departure": "2026-07-25T22:00",
       "approximateCoordinates": [
-        51.5305714,
-        -0.2144024
-      ]
+        51.53085138782463,
+        -0.21458924880359698
+      ],
+      "referenceDistance": 3035.289,
+      "previousOffsetMetres": 33.74,
+      "referenceLine": "HS1 LINK"
     },
     {
       "street": "Oliphant Street",
@@ -43,9 +52,12 @@
       "arrival": "2026-08-14T09:00",
       "departure": "2026-08-16T12:00",
       "approximateCoordinates": [
-        51.53037,
-        -0.2144183
-      ]
+        51.53068118763871,
+        -0.2146259649773458
+      ],
+      "referenceDistance": 3036.031,
+      "previousOffsetMetres": 37.5,
+      "referenceLine": "HS2 DOWN MAIN"
     },
     {
       "street": "Peach Road",
@@ -54,9 +66,12 @@
       "arrival": "2026-07-26T21:00",
       "departure": "2026-07-27T12:30",
       "approximateCoordinates": [
-        51.5307693,
-        -0.2136917
-      ]
+        51.53103787603998,
+        -0.21387092398605803
+      ],
+      "referenceDistance": 2981.306,
+      "previousOffsetMetres": 32.36,
+      "referenceLine": "HS1 LINK"
     },
     {
       "street": "Peach Road",
@@ -65,9 +80,12 @@
       "arrival": "2026-08-17T09:00",
       "departure": "2026-08-19T03:00",
       "approximateCoordinates": [
-        51.5305464,
-        -0.2137869
-      ]
+        51.53084695430499,
+        -0.21398746222636514
+      ],
+      "referenceDistance": 2988.047,
+      "previousOffsetMetres": 36.21,
+      "referenceLine": "HS2 DOWN MAIN"
     },
     {
       "street": "Sixth Avenue",
@@ -76,9 +94,12 @@
       "arrival": "2026-07-28T16:00",
       "departure": "2026-07-31T04:00",
       "approximateCoordinates": [
-        51.5309489,
-        -0.2130311
-      ]
+        51.5312105707498,
+        -0.2132057099483311
+      ],
+      "referenceDistance": 2931.314,
+      "previousOffsetMetres": 31.53,
+      "referenceLine": "HS1 LINK"
     },
     {
       "street": "Sixth Avenue",
@@ -87,9 +108,12 @@
       "arrival": "2026-08-20T04:00",
       "departure": "2026-08-21T01:30",
       "approximateCoordinates": [
-        51.5307412,
-        -0.213074
-      ]
+        51.53103346631511,
+        -0.2132690289688026
+      ],
+      "referenceDistance": 2934.056,
+      "previousOffsetMetres": 35.22,
+      "referenceLine": "HS2 DOWN MAIN"
     },
     {
       "street": "Fifth Avenue",
@@ -98,9 +122,12 @@
       "arrival": "2026-08-06T00:00",
       "departure": "2026-08-07T16:30",
       "approximateCoordinates": [
-        51.5315653,
-        -0.2107733
-      ]
+        51.531801149947405,
+        -0.2109306673475104
+      ],
+      "referenceDistance": 2760.346,
+      "previousOffsetMetres": 28.42,
+      "referenceLine": "HS1 LINK"
     },
     {
       "street": "Fifth Avenue",
@@ -109,9 +136,12 @@
       "arrival": "2026-08-26T16:30",
       "departure": "2026-08-28T03:00",
       "approximateCoordinates": [
-        51.5313036,
-        -0.2110143
-      ]
+        51.531572245331006,
+        -0.21119355631492326
+      ],
+      "referenceDistance": 2778.084,
+      "previousOffsetMetres": 32.37,
+      "referenceLine": "HS2 DOWN MAIN"
     },
     {
       "street": "Beethoven Street",
@@ -120,9 +150,12 @@
       "arrival": "2026-08-09T14:00",
       "departure": "2026-08-10T14:30",
       "approximateCoordinates": [
-        51.5318206,
-        -0.2098353
-      ]
+        51.532046375067345,
+        -0.20998593996272885
+      ],
+      "referenceDistance": 2689.352,
+      "previousOffsetMetres": 27.2,
+      "referenceLine": "HS1 LINK"
     },
     {
       "street": "Beethoven Street",
@@ -131,9 +164,12 @@
       "arrival": "2026-08-31T10:00",
       "departure": "2026-09-01T09:30",
       "approximateCoordinates": [
-        51.5316631,
-        -0.2096932
-      ]
+        51.531917617993116,
+        -0.20986301742273009
+      ],
+      "referenceDistance": 2678.096,
+      "previousOffsetMetres": 30.67,
+      "referenceLine": "HS2 DOWN MAIN"
     },
     {
       "street": "Herries Street",
@@ -142,9 +178,12 @@
       "arrival": "2026-08-16T03:30",
       "departure": "2026-08-24T17:30",
       "approximateCoordinates": [
-        51.5322611,
-        -0.208225
-      ]
+        51.532467668003356,
+        -0.20836281663251854
+      ],
+      "referenceDistance": 2567.379,
+      "previousOffsetMetres": 24.89,
+      "referenceLine": "HS1 LINK"
     },
     {
       "street": "Herries Street",
@@ -153,9 +192,12 @@
       "arrival": "2026-09-06T04:00",
       "departure": "2026-09-07T21:30",
       "approximateCoordinates": [
-        51.5320784,
-        -0.2081752
-      ]
+        51.53231477151094,
+        -0.20833290129185728
+      ],
+      "referenceDistance": 2563.113,
+      "previousOffsetMetres": 28.48,
+      "referenceLine": "HS2 DOWN MAIN"
     },
     {
       "street": "Bravington Road",
@@ -171,9 +213,12 @@
       "arrival": "2026-09-13T21:30",
       "departure": "2026-09-14T20:30",
       "approximateCoordinates": [
-        51.5326331,
-        -0.2061416
-      ]
+        51.532846538533576,
+        -0.2062839904853752
+      ],
+      "referenceDistance": 2409.146,
+      "previousOffsetMetres": 25.72,
+      "referenceLine": "HS2 DOWN MAIN"
     },
     {
       "street": "Kilburn Lane (east)",
@@ -182,9 +227,12 @@
       "arrival": "2026-08-26T12:00",
       "departure": "2026-08-29T15:30",
       "approximateCoordinates": [
-        51.5324725,
-        -0.207445
-      ]
+        51.53267143370428,
+        -0.2075777244034626
+      ],
+      "referenceDistance": 2508.383,
+      "previousOffsetMetres": 23.97,
+      "referenceLine": "HS1 LINK"
     },
     {
       "street": "Kilburn Lane (east)",
@@ -193,9 +241,1038 @@
       "arrival": "2026-09-13T22:30",
       "departure": "2026-09-16T23:30",
       "approximateCoordinates": [
-        51.5326331,
-        -0.2061416
-      ]
+        51.532846538533576,
+        -0.2062839904853752
+      ],
+      "referenceDistance": 2409.146,
+      "previousOffsetMetres": 25.72,
+      "referenceLine": "HS2 DOWN MAIN"
     }
-  ]
+  ],
+  "diagramPoints": [
+    {
+      "machine": "Madeleine",
+      "diagramPixelX": 26,
+      "dateLabel": null,
+      "dateUncertain": false,
+      "coordinates": [
+        51.530261465000834,
+        -0.216861389639217
+      ],
+      "referenceLine": "HS1 LINK"
+    },
+    {
+      "machine": "Madeleine",
+      "diagramPixelX": 55,
+      "dateLabel": null,
+      "dateUncertain": false,
+      "coordinates": [
+        51.53032058630347,
+        -0.21663368748051873
+      ],
+      "referenceLine": "HS1 LINK"
+    },
+    {
+      "machine": "Madeleine",
+      "diagramPixelX": 74,
+      "dateLabel": null,
+      "dateUncertain": false,
+      "coordinates": [
+        51.530359321220985,
+        -0.21648450333561825
+      ],
+      "referenceLine": "HS1 LINK"
+    },
+    {
+      "machine": "Madeleine",
+      "diagramPixelX": 82,
+      "dateLabel": null,
+      "dateUncertain": false,
+      "coordinates": [
+        51.53037563060676,
+        -0.2164216888871205
+      ],
+      "referenceLine": "HS1 LINK"
+    },
+    {
+      "machine": "Madeleine",
+      "diagramPixelX": 99,
+      "dateLabel": null,
+      "dateUncertain": false,
+      "coordinates": [
+        51.53041028760891,
+        -0.21628820781744687
+      ],
+      "referenceLine": "HS1 LINK"
+    },
+    {
+      "machine": "Madeleine",
+      "diagramPixelX": 140,
+      "dateLabel": null,
+      "dateUncertain": false,
+      "coordinates": [
+        51.53049387117031,
+        -0.21596628183674768
+      ],
+      "referenceLine": "HS1 LINK"
+    },
+    {
+      "machine": "Madeleine",
+      "diagramPixelX": 178,
+      "dateLabel": "2026-07-21",
+      "dateUncertain": false,
+      "coordinates": [
+        51.53057133884407,
+        -0.2156679109010675
+      ],
+      "referenceLine": "HS1 LINK"
+    },
+    {
+      "machine": "Madeleine",
+      "diagramPixelX": 233,
+      "dateLabel": "2026-07-22",
+      "dateUncertain": false,
+      "coordinates": [
+        51.530683461592744,
+        -0.21523605636217094
+      ],
+      "referenceLine": "HS1 LINK"
+    },
+    {
+      "machine": "Madeleine",
+      "diagramPixelX": 289,
+      "dateLabel": "2026-07-23",
+      "dateUncertain": false,
+      "coordinates": [
+        51.53079762015819,
+        -0.21479634702662306
+      ],
+      "referenceLine": "HS1 LINK"
+    },
+    {
+      "machine": "Madeleine",
+      "diagramPixelX": 320,
+      "dateLabel": "2026-07-24",
+      "dateUncertain": false,
+      "coordinates": [
+        51.530860815268326,
+        -0.21455293617650437
+      ],
+      "referenceLine": "HS1 LINK"
+    },
+    {
+      "machine": "Madeleine",
+      "diagramPixelX": 347,
+      "dateLabel": "2026-07-25",
+      "dateUncertain": false,
+      "coordinates": [
+        51.53091585507094,
+        -0.21434093218166309
+      ],
+      "referenceLine": "HS1 LINK"
+    },
+    {
+      "machine": "Madeleine",
+      "diagramPixelX": 396,
+      "dateLabel": "2026-07-26",
+      "dateUncertain": false,
+      "coordinates": [
+        51.53101574156557,
+        -0.21395618319699378
+      ],
+      "referenceLine": "HS1 LINK"
+    },
+    {
+      "machine": "Madeleine",
+      "diagramPixelX": 445,
+      "dateLabel": "2026-07-27",
+      "dateUncertain": false,
+      "coordinates": [
+        51.531115626614266,
+        -0.2135714324428271
+      ],
+      "referenceLine": "HS1 LINK"
+    },
+    {
+      "machine": "Madeleine",
+      "diagramPixelX": 487,
+      "dateLabel": "2026-07-28",
+      "dateUncertain": false,
+      "coordinates": [
+        51.53120124192973,
+        -0.21324164514774122
+      ],
+      "referenceLine": "HS1 LINK"
+    },
+    {
+      "machine": "Madeleine",
+      "diagramPixelX": 530,
+      "dateLabel": "2026-07-29",
+      "dateUncertain": false,
+      "coordinates": [
+        51.53128889380431,
+        -0.212904003893386
+      ],
+      "referenceLine": "HS1 LINK"
+    },
+    {
+      "machine": "Madeleine",
+      "diagramPixelX": 537,
+      "dateLabel": "2026-07-30",
+      "dateUncertain": false,
+      "coordinates": [
+        51.53130316257178,
+        -0.2128490388844013
+      ],
+      "referenceLine": "HS1 LINK"
+    },
+    {
+      "machine": "Madeleine",
+      "diagramPixelX": 557,
+      "dateLabel": "2026-07-31",
+      "dateUncertain": false,
+      "coordinates": [
+        51.53134393079954,
+        -0.21269199612510753
+      ],
+      "referenceLine": "HS1 LINK"
+    },
+    {
+      "machine": "Madeleine",
+      "diagramPixelX": 597,
+      "dateLabel": "2026-08-01",
+      "dateUncertain": false,
+      "coordinates": [
+        51.53142546644902,
+        -0.21237790966654452
+      ],
+      "referenceLine": "HS1 LINK"
+    },
+    {
+      "machine": "Madeleine",
+      "diagramPixelX": 644,
+      "dateLabel": "2026-08-02",
+      "dateUncertain": false,
+      "coordinates": [
+        51.53152127005593,
+        -0.2120088568713724
+      ],
+      "referenceLine": "HS1 LINK"
+    },
+    {
+      "machine": "Madeleine",
+      "diagramPixelX": 688,
+      "dateLabel": "2026-08-03",
+      "dateUncertain": false,
+      "coordinates": [
+        51.53161095664378,
+        -0.21166335870205907
+      ],
+      "referenceLine": "HS1 LINK"
+    },
+    {
+      "machine": "Madeleine",
+      "diagramPixelX": 722,
+      "dateLabel": "2026-08-04",
+      "dateUncertain": false,
+      "coordinates": [
+        51.53168025999421,
+        -0.21139638245172188
+      ],
+      "referenceLine": "HS1 LINK"
+    },
+    {
+      "machine": "Madeleine",
+      "diagramPixelX": 768,
+      "dateLabel": "2026-08-05",
+      "dateUncertain": false,
+      "coordinates": [
+        51.53177402156115,
+        -0.2110351774788373
+      ],
+      "referenceLine": "HS1 LINK"
+    },
+    {
+      "machine": "Madeleine",
+      "diagramPixelX": 789,
+      "dateLabel": "2026-08-06",
+      "dateUncertain": false,
+      "coordinates": [
+        51.53181682522149,
+        -0.2108702789648858
+      ],
+      "referenceLine": "HS1 LINK"
+    },
+    {
+      "machine": "Madeleine",
+      "diagramPixelX": 813,
+      "dateLabel": "2026-08-07",
+      "dateUncertain": false,
+      "coordinates": [
+        51.53186574436274,
+        -0.21068182378805472
+      ],
+      "referenceLine": "HS1 LINK"
+    },
+    {
+      "machine": "Madeleine",
+      "diagramPixelX": 857,
+      "dateLabel": "2026-08-08",
+      "dateUncertain": false,
+      "coordinates": [
+        51.531955426952386,
+        -0.2103363204593052
+      ],
+      "referenceLine": "HS1 LINK"
+    },
+    {
+      "machine": "Madeleine",
+      "diagramPixelX": 899,
+      "dateLabel": "2026-08-09",
+      "dateUncertain": false,
+      "coordinates": [
+        51.53204103293711,
+        -0.2100065211397822
+      ],
+      "referenceLine": "HS1 LINK"
+    },
+    {
+      "machine": "Madeleine",
+      "diagramPixelX": 938,
+      "dateLabel": "2026-08-10",
+      "dateUncertain": false,
+      "coordinates": [
+        51.5321205226553,
+        -0.20970027734882069
+      ],
+      "referenceLine": "HS1 LINK"
+    },
+    {
+      "machine": "Madeleine",
+      "diagramPixelX": 984,
+      "dateLabel": "2026-08-11",
+      "dateUncertain": false,
+      "coordinates": [
+        51.532214279547226,
+        -0.20933906592739476
+      ],
+      "referenceLine": "HS1 LINK"
+    },
+    {
+      "machine": "Madeleine",
+      "diagramPixelX": 1010,
+      "dateLabel": "2026-08-12",
+      "dateUncertain": false,
+      "coordinates": [
+        51.532267271583855,
+        -0.20913490197640394
+      ],
+      "referenceLine": "HS1 LINK"
+    },
+    {
+      "machine": "Madeleine",
+      "diagramPixelX": 1039,
+      "dateLabel": "2026-08-13",
+      "dateUncertain": false,
+      "coordinates": [
+        51.53232637825579,
+        -0.2089071804923868
+      ],
+      "referenceLine": "HS1 LINK"
+    },
+    {
+      "machine": "Madeleine",
+      "diagramPixelX": 1070,
+      "dateLabel": "2026-08-14",
+      "dateUncertain": false,
+      "coordinates": [
+        51.53238956048516,
+        -0.20866375325657235
+      ],
+      "referenceLine": "HS1 LINK"
+    },
+    {
+      "machine": "Madeleine",
+      "diagramPixelX": 1076,
+      "dateLabel": "2026-08-15",
+      "dateUncertain": false,
+      "coordinates": [
+        51.532401789126375,
+        -0.2086166381521724
+      ],
+      "referenceLine": "HS1 LINK"
+    },
+    {
+      "machine": "Madeleine",
+      "diagramPixelX": 1129,
+      "dateLabel": null,
+      "dateUncertain": false,
+      "coordinates": [
+        51.53250980901527,
+        -0.2082004543561542
+      ],
+      "referenceLine": "HS1 LINK"
+    },
+    {
+      "machine": "Madeleine",
+      "diagramPixelX": 1142,
+      "dateLabel": null,
+      "dateUncertain": false,
+      "coordinates": [
+        51.532536304251074,
+        -0.20809837125531788
+      ],
+      "referenceLine": "HS1 LINK"
+    },
+    {
+      "machine": "Madeleine",
+      "diagramPixelX": 1170,
+      "dateLabel": null,
+      "dateUncertain": false,
+      "coordinates": [
+        51.53259337022448,
+        -0.2078784993096523
+      ],
+      "referenceLine": "HS1 LINK"
+    },
+    {
+      "machine": "Madeleine",
+      "diagramPixelX": 1207,
+      "dateLabel": null,
+      "dateUncertain": false,
+      "coordinates": [
+        51.53266877871913,
+        -0.20758795376031755
+      ],
+      "referenceLine": "HS1 LINK"
+    },
+    {
+      "machine": "Madeleine",
+      "diagramPixelX": 1248,
+      "dateLabel": null,
+      "dateUncertain": false,
+      "coordinates": [
+        51.532752338541044,
+        -0.20726599671683227
+      ],
+      "referenceLine": "HS1 LINK"
+    },
+    {
+      "machine": "Madeleine",
+      "diagramPixelX": 1294,
+      "dateLabel": null,
+      "dateUncertain": false,
+      "coordinates": [
+        51.53284608746848,
+        -0.20690477520387182
+      ],
+      "referenceLine": "HS1 LINK"
+    },
+    {
+      "machine": "Madeleine",
+      "diagramPixelX": 1328,
+      "dateLabel": null,
+      "dateUncertain": false,
+      "coordinates": [
+        51.53291537936218,
+        -0.20663778440605393
+      ],
+      "referenceLine": "HS1 LINK"
+    },
+    {
+      "machine": "Madeleine",
+      "diagramPixelX": 1371,
+      "dateLabel": null,
+      "dateUncertain": false,
+      "coordinates": [
+        51.5330030122086,
+        -0.20630011833896628
+      ],
+      "referenceLine": "HS1 LINK"
+    },
+    {
+      "machine": "Madeleine",
+      "diagramPixelX": 1395,
+      "dateLabel": null,
+      "dateUncertain": false,
+      "coordinates": [
+        51.5330519236493,
+        -0.20611165334440934
+      ],
+      "referenceLine": "HS1 LINK"
+    },
+    {
+      "machine": "Madeleine",
+      "diagramPixelX": 1441,
+      "dateLabel": null,
+      "dateUncertain": false,
+      "coordinates": [
+        51.53314566844087,
+        -0.2057504268068084
+      ],
+      "referenceLine": "HS1 LINK"
+    },
+    {
+      "machine": "Madeleine",
+      "diagramPixelX": 1468,
+      "dateLabel": null,
+      "dateUncertain": false,
+      "coordinates": [
+        51.53320069288022,
+        -0.2055384024197992
+      ],
+      "referenceLine": "HS1 LINK"
+    },
+    {
+      "machine": "Madeleine",
+      "diagramPixelX": 1515,
+      "dateLabel": null,
+      "dateUncertain": false,
+      "coordinates": [
+        51.53329647380231,
+        -0.20516932077343353
+      ],
+      "referenceLine": "HS1 LINK"
+    },
+    {
+      "machine": "Madeleine",
+      "diagramPixelX": 1550,
+      "dateLabel": null,
+      "dateUncertain": false,
+      "coordinates": [
+        51.53336780006314,
+        -0.20489447228641502
+      ],
+      "referenceLine": "HS1 LINK"
+    },
+    {
+      "machine": "Madeleine",
+      "diagramPixelX": 1589,
+      "dateLabel": null,
+      "dateUncertain": false,
+      "coordinates": [
+        51.53344727627568,
+        -0.20458821097891583
+      ],
+      "referenceLine": "HS1 LINK"
+    },
+    {
+      "machine": "Madeleine",
+      "diagramPixelX": 1629,
+      "dateLabel": null,
+      "dateUncertain": false,
+      "coordinates": [
+        51.533528790335765,
+        -0.204274096285408
+      ],
+      "referenceLine": "HS1 LINK"
+    },
+    {
+      "machine": "Karen",
+      "diagramPixelX": 27,
+      "dateLabel": null,
+      "dateUncertain": false,
+      "coordinates": [
+        51.53005108426025,
+        -0.2170528448329324
+      ],
+      "referenceLine": "HS2 DOWN MAIN"
+    },
+    {
+      "machine": "Karen",
+      "diagramPixelX": 66,
+      "dateLabel": null,
+      "dateUncertain": false,
+      "coordinates": [
+        51.53013034107787,
+        -0.21674759869344778
+      ],
+      "referenceLine": "HS2 DOWN MAIN"
+    },
+    {
+      "machine": "Karen",
+      "diagramPixelX": 107,
+      "dateLabel": null,
+      "dateUncertain": false,
+      "coordinates": [
+        51.530213660653196,
+        -0.21642669722872498
+      ],
+      "referenceLine": "HS2 DOWN MAIN"
+    },
+    {
+      "machine": "Karen",
+      "diagramPixelX": 149,
+      "dateLabel": null,
+      "dateUncertain": false,
+      "coordinates": [
+        51.53029901228859,
+        -0.21609796823538
+      ],
+      "referenceLine": "HS2 DOWN MAIN"
+    },
+    {
+      "machine": "Karen",
+      "diagramPixelX": 193,
+      "dateLabel": "2026-08-10",
+      "dateUncertain": false,
+      "coordinates": [
+        51.5303884266226,
+        -0.21575358373921155
+      ],
+      "referenceLine": "HS2 DOWN MAIN"
+    },
+    {
+      "machine": "Karen",
+      "diagramPixelX": 236,
+      "dateLabel": "2026-08-11 / 2026-08-12",
+      "dateUncertain": true,
+      "coordinates": [
+        51.53047580848411,
+        -0.21541702532128884
+      ],
+      "referenceLine": "HS2 DOWN MAIN"
+    },
+    {
+      "machine": "Karen",
+      "diagramPixelX": 308,
+      "dateLabel": "2026-08-13",
+      "dateUncertain": false,
+      "coordinates": [
+        51.530622119383025,
+        -0.2148534823203185
+      ],
+      "referenceLine": "HS2 DOWN MAIN"
+    },
+    {
+      "machine": "Karen",
+      "diagramPixelX": 345,
+      "dateLabel": "2026-08-14",
+      "dateUncertain": false,
+      "coordinates": [
+        51.53069730560792,
+        -0.21456388228108542
+      ],
+      "referenceLine": "HS2 DOWN MAIN"
+    },
+    {
+      "machine": "Karen",
+      "diagramPixelX": 352,
+      "dateLabel": "2026-08-15",
+      "dateUncertain": false,
+      "coordinates": [
+        51.53071152998251,
+        -0.21450909300226775
+      ],
+      "referenceLine": "HS2 DOWN MAIN"
+    },
+    {
+      "machine": "Karen",
+      "diagramPixelX": 379,
+      "dateLabel": "2026-08-16",
+      "dateUncertain": false,
+      "coordinates": [
+        51.53076639549598,
+        -0.21429776281981244
+      ],
+      "referenceLine": "HS2 DOWN MAIN"
+    },
+    {
+      "machine": "Karen",
+      "diagramPixelX": 423,
+      "dateLabel": "2026-08-17",
+      "dateUncertain": false,
+      "coordinates": [
+        51.53085580462906,
+        -0.2139533714829258
+      ],
+      "referenceLine": "HS2 DOWN MAIN"
+    },
+    {
+      "machine": "Karen",
+      "diagramPixelX": 461,
+      "dateLabel": "2026-08-18",
+      "dateUncertain": false,
+      "coordinates": [
+        51.530933020895226,
+        -0.21365594160689783
+      ],
+      "referenceLine": "HS2 DOWN MAIN"
+    },
+    {
+      "machine": "Karen",
+      "diagramPixelX": 478,
+      "dateLabel": "2026-08-19",
+      "dateUncertain": false,
+      "coordinates": [
+        51.530967564996686,
+        -0.21352288070546024
+      ],
+      "referenceLine": "HS2 DOWN MAIN"
+    },
+    {
+      "machine": "Karen",
+      "diagramPixelX": 520,
+      "dateLabel": "2026-08-20",
+      "dateUncertain": false,
+      "coordinates": [
+        51.53105290772997,
+        -0.21319414058266256
+      ],
+      "referenceLine": "HS2 DOWN MAIN"
+    },
+    {
+      "machine": "Karen",
+      "diagramPixelX": 561,
+      "dateLabel": "2026-08-21",
+      "dateUncertain": false,
+      "coordinates": [
+        51.5311362182145,
+        -0.212873226852991
+      ],
+      "referenceLine": "HS2 DOWN MAIN"
+    },
+    {
+      "machine": "Karen",
+      "diagramPixelX": 603,
+      "dateLabel": "2026-08-22",
+      "dateUncertain": false,
+      "coordinates": [
+        51.53122155889134,
+        -0.21254448419718694
+      ],
+      "referenceLine": "HS2 DOWN MAIN"
+    },
+    {
+      "machine": "Karen",
+      "diagramPixelX": 659,
+      "dateLabel": "2026-08-23",
+      "dateUncertain": false,
+      "coordinates": [
+        51.53133534581975,
+        -0.21210615931495796
+      ],
+      "referenceLine": "HS2 DOWN MAIN"
+    },
+    {
+      "machine": "Karen",
+      "diagramPixelX": 712,
+      "dateLabel": "2026-08-24",
+      "dateUncertain": false,
+      "coordinates": [
+        51.53144303574366,
+        -0.21169131430952323
+      ],
+      "referenceLine": "HS2 DOWN MAIN"
+    },
+    {
+      "machine": "Karen",
+      "diagramPixelX": 725,
+      "dateLabel": "2026-08-25",
+      "dateUncertain": false,
+      "coordinates": [
+        51.53146944969482,
+        -0.21158955935872262
+      ],
+      "referenceLine": "HS2 DOWN MAIN"
+    },
+    {
+      "machine": "Karen",
+      "diagramPixelX": 764,
+      "dateLabel": "2026-08-26",
+      "dateUncertain": false,
+      "coordinates": [
+        51.53154869142238,
+        -0.2112842940846945
+      ],
+      "referenceLine": "HS2 DOWN MAIN"
+    },
+    {
+      "machine": "Karen",
+      "diagramPixelX": 805,
+      "dateLabel": "2026-08-27",
+      "dateUncertain": false,
+      "coordinates": [
+        51.53163199673498,
+        -0.21096337357297992
+      ],
+      "referenceLine": "HS2 DOWN MAIN"
+    },
+    {
+      "machine": "Karen",
+      "diagramPixelX": 838,
+      "dateLabel": "2026-08-28",
+      "dateUncertain": false,
+      "coordinates": [
+        51.531699046029466,
+        -0.21070507040837436
+      ],
+      "referenceLine": "HS2 DOWN MAIN"
+    },
+    {
+      "machine": "Karen",
+      "diagramPixelX": 881,
+      "dateLabel": "2026-08-29",
+      "dateUncertain": false,
+      "coordinates": [
+        51.53178641294925,
+        -0.21036849278485323
+      ],
+      "referenceLine": "HS2 DOWN MAIN"
+    },
+    {
+      "machine": "Karen",
+      "diagramPixelX": 923,
+      "dateLabel": "2026-08-30",
+      "dateUncertain": false,
+      "coordinates": [
+        51.531871746715815,
+        -0.21003974104323422
+      ],
+      "referenceLine": "HS2 DOWN MAIN"
+    },
+    {
+      "machine": "Karen",
+      "diagramPixelX": 948,
+      "dateLabel": "2026-08-31",
+      "dateUncertain": false,
+      "coordinates": [
+        51.531922540152195,
+        -0.2098440548887771
+      ],
+      "referenceLine": "HS2 DOWN MAIN"
+    },
+    {
+      "machine": "Karen",
+      "diagramPixelX": 988,
+      "dateLabel": "2026-09-01",
+      "dateUncertain": false,
+      "coordinates": [
+        51.53200380964153,
+        -0.2095309566029719
+      ],
+      "referenceLine": "HS2 DOWN MAIN"
+    },
+    {
+      "machine": "Karen",
+      "diagramPixelX": 1033,
+      "dateLabel": "2026-09-02",
+      "dateUncertain": false,
+      "coordinates": [
+        51.53209523682473,
+        -0.20917871973261185
+      ],
+      "referenceLine": "HS2 DOWN MAIN"
+    },
+    {
+      "machine": "Karen",
+      "diagramPixelX": 1066,
+      "dateLabel": "2026-09-03",
+      "dateUncertain": false,
+      "coordinates": [
+        51.532162282152946,
+        -0.20892041141663836
+      ],
+      "referenceLine": "HS2 DOWN MAIN"
+    },
+    {
+      "machine": "Karen",
+      "diagramPixelX": 1072,
+      "dateLabel": "2026-09-04",
+      "dateUncertain": false,
+      "coordinates": [
+        51.53217447208927,
+        -0.20887344614702288
+      ],
+      "referenceLine": "HS2 DOWN MAIN"
+    },
+    {
+      "machine": "Karen",
+      "diagramPixelX": 1109,
+      "dateLabel": "2026-09-05",
+      "dateUncertain": false,
+      "coordinates": [
+        51.53224964374391,
+        -0.2085838269735481
+      ],
+      "referenceLine": "HS2 DOWN MAIN"
+    },
+    {
+      "machine": "Karen",
+      "diagramPixelX": 1149,
+      "dateLabel": null,
+      "dateUncertain": false,
+      "coordinates": [
+        51.53233090934567,
+        -0.20827072394987214
+      ],
+      "referenceLine": "HS2 DOWN MAIN"
+    },
+    {
+      "machine": "Karen",
+      "diagramPixelX": 1169,
+      "dateLabel": null,
+      "dateUncertain": false,
+      "coordinates": [
+        51.532371541561,
+        -0.20811417184760783
+      ],
+      "referenceLine": "HS2 DOWN MAIN"
+    },
+    {
+      "machine": "Karen",
+      "diagramPixelX": 1207,
+      "dateLabel": null,
+      "dateUncertain": false,
+      "coordinates": [
+        51.53244874327039,
+        -0.20781672282022765
+      ],
+      "referenceLine": "HS2 DOWN MAIN"
+    },
+    {
+      "machine": "Karen",
+      "diagramPixelX": 1252,
+      "dateLabel": null,
+      "dateUncertain": false,
+      "coordinates": [
+        51.532540164513954,
+        -0.2074644787060676
+      ],
+      "referenceLine": "HS2 DOWN MAIN"
+    },
+    {
+      "machine": "Karen",
+      "diagramPixelX": 1267,
+      "dateLabel": null,
+      "dateUncertain": false,
+      "coordinates": [
+        51.53257063784079,
+        -0.20734706357063964
+      ],
+      "referenceLine": "HS2 DOWN MAIN"
+    },
+    {
+      "machine": "Karen",
+      "diagramPixelX": 1288,
+      "dateLabel": null,
+      "dateUncertain": false,
+      "coordinates": [
+        51.5326133013939,
+        -0.2071826828527342
+      ],
+      "referenceLine": "HS2 DOWN MAIN"
+    },
+    {
+      "machine": "Karen",
+      "diagramPixelX": 1335,
+      "dateLabel": null,
+      "dateUncertain": false,
+      "coordinates": [
+        51.53270878352736,
+        -0.20681478064279793
+      ],
+      "referenceLine": "HS2 DOWN MAIN"
+    },
+    {
+      "machine": "Karen",
+      "diagramPixelX": 1377,
+      "dateLabel": null,
+      "dateUncertain": false,
+      "coordinates": [
+        51.53279410791813,
+        -0.20648601629771834
+      ],
+      "referenceLine": "HS2 DOWN MAIN"
+    },
+    {
+      "machine": "Karen",
+      "diagramPixelX": 1421,
+      "dateLabel": null,
+      "dateUncertain": false,
+      "coordinates": [
+        51.53288349362752,
+        -0.20614159471185975
+      ],
+      "referenceLine": "HS2 DOWN MAIN"
+    },
+    {
+      "machine": "Karen",
+      "diagramPixelX": 1465,
+      "dateLabel": null,
+      "dateUncertain": false,
+      "coordinates": [
+        51.532972878731826,
+        -0.20579717207787465
+      ],
+      "referenceLine": "HS2 DOWN MAIN"
+    },
+    {
+      "machine": "Karen",
+      "diagramPixelX": 1512,
+      "dateLabel": null,
+      "dateUncertain": false,
+      "coordinates": [
+        51.53306835684933,
+        -0.20542926441944456
+      ],
+      "referenceLine": "HS2 DOWN MAIN"
+    },
+    {
+      "machine": "Karen",
+      "diagramPixelX": 1548,
+      "dateLabel": null,
+      "dateUncertain": false,
+      "coordinates": [
+        51.533141488528976,
+        -0.20514746198088699
+      ],
+      "referenceLine": "HS2 DOWN MAIN"
+    },
+    {
+      "machine": "Karen",
+      "diagramPixelX": 1572,
+      "dateLabel": null,
+      "dateUncertain": false,
+      "coordinates": [
+        51.53319024231665,
+        -0.20495959300492916
+      ],
+      "referenceLine": "HS2 DOWN MAIN"
+    },
+    {
+      "machine": "Karen",
+      "diagramPixelX": 1605,
+      "dateLabel": null,
+      "dateUncertain": false,
+      "coordinates": [
+        51.53325727879856,
+        -0.20470127286584053
+      ],
+      "referenceLine": "HS2 DOWN MAIN"
+    },
+    {
+      "machine": "Karen",
+      "diagramPixelX": 1639,
+      "dateLabel": null,
+      "dateUncertain": false,
+      "coordinates": [
+        51.53332634564051,
+        -0.20443512376514153
+      ],
+      "referenceLine": "HS2 DOWN MAIN"
+    }
+  ],
+  "diagramRegistration": {
+    "Madeleine": {
+      "anchors": 6,
+      "metresPerPixel": 0.59,
+      "fitRMSEMetres": 3.88
+    },
+    "Karen": {
+      "anchors": 6,
+      "metresPerPixel": 0.588,
+      "fitRMSEMetres": 5.23
+    }
+  }
 }
