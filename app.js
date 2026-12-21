@@ -152,6 +152,12 @@ function hs2BuildPublicSettingsPanel(){
 }
 
 const map=L.map('map',{zoomControl:true}).setView([51.5340,-0.2050],15);
+// Put the pre-existing, approximate routes and their indicative buffer in a
+// separate pane. The TBM timeline can suppress this pane visually without
+// modifying its source GeoJSON, layer toggles, saved preferences or distances.
+const existingTunnelReferencePane=map.createPane('hs2ExistingTunnelReference');
+existingTunnelReferencePane.style.zIndex='395';
+
 // A real Leaflet control keeps the legend in the control pane, above tile and overlay panes.
 const hs2HotspotLegendControl=L.control({position:'bottomright'});
 hs2HotspotLegendControl.onAdd=function(){
@@ -1367,11 +1373,11 @@ async function loadRoute(){
     if(route){
       routeFeature=route;
       routeLines=route.geometry.type==='MultiLineString'?route.geometry.coordinates.map(line=>line.map(c=>[c[1],c[0]])):[route.geometry.coordinates.map(c=>[c[1],c[0]])];
-      L.geoJSON(route,{style:{color:'#142e63',weight:3,opacity:1,lineCap:'round'}}).addTo(tunnelLayer);
+      L.geoJSON(route,{pane:'hs2ExistingTunnelReference',style:{color:'#142e63',weight:3,opacity:1,lineCap:'round'}}).addTo(tunnelLayer);
       // Turf computes a true geographic 30 metre buffer, not a pixel-width stroke.
       if(window.turf && typeof turf.buffer==='function'){
         const corridor=turf.buffer(route,30,{units:'meters',steps:32});
-        L.geoJSON(corridor,{style:{color:'#315b9c',weight:1.5,opacity:.75,fillColor:'#648cc8',fillOpacity:.28},interactive:false}).addTo(corridorLayer);
+        L.geoJSON(corridor,{pane:'hs2ExistingTunnelReference',style:{color:'#315b9c',weight:1.5,opacity:.75,fillColor:'#648cc8',fillOpacity:.28},interactive:false}).addTo(corridorLayer);
       }
     }
     if(zone){
@@ -1526,6 +1532,13 @@ loadSafeguarding2019();
   const sourceNote=document.createElement('p');sourceNote.className='hint';
   sourceNote.textContent='Distance is the shortest horizontal distance to the selected line(s). Both published lines include the historical HS1 LINK, which is not a verified second HS2 bore; this is not a property eligibility test.';
   sourceLabel.insertAdjacentElement('afterend',sourceNote);
+  const tbmDisplayNote=document.createElement('p');
+  tbmDisplayNote.id='tbmTunnelReferenceDisplayNote';
+  tbmDisplayNote.className='hint';
+  tbmDisplayNote.hidden=true;
+  tbmDisplayNote.textContent='The timeline is showing the Annex A tunnel traces. Existing tunnel lines and the editable-route buffer are temporarily hidden, but distances still use the selected property distance source. Enable Compare previous tunnel lines in the timeline to see the existing references.';
+  sourceNote.insertAdjacentElement('afterend',tbmDisplayNote);
+
   sourceSelect.addEventListener('change',()=>{
     distanceRouteSource=sourceSelect.value;
     render();
@@ -1544,7 +1557,7 @@ loadSafeguarding2019();
           published2013AllLines.push(coordinates);
           if(!isLink)published2013MainLines.push(coordinates);
         }
-        L.geoJSON(f,{interactive:false,style:{color:isLink?'#c14788':'#087eac',weight:3,opacity:0.95,dashArray:'8 6'}}).addTo(group);
+        L.geoJSON(f,{pane:'hs2ExistingTunnelReference',interactive:false,style:{color:isLink?'#c14788':'#087eac',weight:3,opacity:0.95,dashArray:'8 6'}}).addTo(group);
       }
       publishedOption.disabled=!published2013MainLines.length;
       bothOption.disabled=published2013AllLines.length<2;
