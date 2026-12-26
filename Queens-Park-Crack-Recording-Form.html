@@ -51,6 +51,14 @@ html{overflow-anchor:none;scroll-behavior:auto}*{box-sizing:border-box}body{marg
 .guide-dialog .pdf-dialog-actions .button{min-width:38px}
 @media(max-width:520px){.guide-dialog{height:90vh;max-height:90vh}.guide-scroll{padding:6px}.guide-dialog .pdf-dialog-actions{justify-content:flex-end}}
 
+/* Keep modal previews within the visible area of an auto-height embed. */
+html.qp-embedded-viewport .pdf-dialog{
+ position:fixed;inset:auto;left:50%;top:calc(var(--qp-frame-visible-top,0px) + 8px);
+ transform:translateX(-50%);margin:0;
+ height:min(1000px,calc(var(--qp-frame-visible-height,700px) - 16px));
+ max-height:calc(var(--qp-frame-visible-height,700px) - 16px);
+}
+
 </style>
 <style id="report-styles">
 /* Shared layout for the preview, self-contained report and A4 print output. */
@@ -29191,6 +29199,41 @@ document.addEventListener('click',e=>{const b=e.target.closest('[data-action]');
  case'save-draft':saveDraft();return;case'export':exportReport();return;case'print':printReport();return;case'copy':copyReport();return;case'reset':if(confirm('Start a new report? Unsaved information and photos will be removed from this session.')){state=empty();propertyDetailsOpen=false;recipientDetailsOpen=false;active=0;seen=new Set([0]);go(0)}return;default:return
  }markChanged();render()});
 render();
+
+/* Optional parent-page integration: send layout height only, never report data. */
+function connectAutoHeight(){
+ if(!window.parent||window.parent===window)return;
+ let pending=false,lastHeight=0;
+ const requestHeight=()=>{
+  if(pending)return;pending=true;
+  window.requestAnimationFrame(()=>{
+   pending=false;const body=document.body;
+   const height=Math.ceil(Math.max(body.offsetHeight,body.getBoundingClientRect().height))+2;
+   if(height>0&&Math.abs(height-lastHeight)>1){
+    lastHeight=height;
+    window.parent.postMessage({type:'qp-crack-form:height',height},'*');
+   }
+  });
+ };
+ window.addEventListener('message',event=>{
+  if(event.source!==window.parent||!event.data||typeof event.data!=='object')return;
+  if(event.data.type==='qp-crack-form:request-height'){lastHeight=0;requestHeight();return}
+  if(event.data.type!=='qp-crack-form:viewport')return;
+  const top=Number(event.data.top),height=Number(event.data.height);
+  if(!Number.isFinite(top)||!Number.isFinite(height)||height<120)return;
+  const root=document.documentElement;
+  root.classList.add('qp-embedded-viewport');
+  root.style.setProperty('--qp-frame-visible-top',Math.max(0,Math.round(top))+'px');
+  root.style.setProperty('--qp-frame-visible-height',Math.round(height)+'px');
+ });
+ if(typeof ResizeObserver!=='undefined'){const observer=new ResizeObserver(requestHeight);observer.observe(document.body)}
+ window.addEventListener('resize',requestHeight,{passive:true});
+ window.addEventListener('load',requestHeight);
+ document.addEventListener('load',requestHeight,true);
+ requestHeight();
+}
+connectAutoHeight();
+
 </script>
 </body>
 </html>
