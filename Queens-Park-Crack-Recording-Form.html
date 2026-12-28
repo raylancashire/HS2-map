@@ -28933,7 +28933,7 @@ function render(){
  if(step===5){html+=heading('Confirm your evidence and prepare your private report. Choose any intended recipients; the form does not contact them.')+'<h3>What evidence have you collected?</h3>'+cardGrid(evidenceOptions,state.evidence,'evidence',true)+localUpload('property',state.attachments)+'<details class="section property-details" id="property-details" '+(propertyDetailsOpen?'open':'')+'><summary>Property details (optional)</summary><div class="property-details-body"><p class="hint">Include only the details you want in your exported report. The report may contain personal information.</p><div class="fields">'+field('Property address','property',state.property,'text','autocomplete="street-address"')+field('Name','name',state.name,'text','autocomplete="name"')+field('Contact details','contact',state.contact,'text','autocomplete="email"')+field('Report date','reportDate',state.reportDate,'date')+'</div>'+area('Additional context or correspondence','notes',state.notes)+'</div></details><details class="section property-details" id="recipient-details" '+(recipientDetailsOpen?'open':'')+'><summary>Who might you share this report with?</summary><div class="property-details-body">'+cardGrid(recipients,state.recipients,'recipients',true)+'<p class="hint">HS2 Helpdesk: 08081 434 434 · <a href="mailto:HS2enquiries@hs2.org.uk">HS2enquiries@hs2.org.uk</a>. Contacting HS2 does not establish a claim or its cause.</p></div></details><div class="section"><h3>Review your report</h3><div id="review-preview" class="formatted-review"></div>'+checkbox('I have checked the report and understand this is a record of observations, not a structural assessment or proof of cause.','reviewed',state.reviewed)+'<div class="report-actions"><button type="button" data-action="export" class="button" '+(!state.reviewed?'disabled':'')+'>Download report</button><button type="button" data-action="print" class="button secondary" '+(!state.reviewed?'disabled':'')+'>View and download PDF</button><button type="button" data-action="copy" class="button neutral" '+(!state.reviewed?'disabled':'')+'>Copy report text</button></div><div class="hint report-help"><p><strong>Download report:</strong> Save the formatted report as HTML, including attached photographs.</p><p><strong>View and download PDF:</strong> Preview the private A4 PDF and download it directly.</p><p><strong>Copy report text:</strong> Copy the written report to the clipboard, without photographs.</p><p>Keep original full-resolution photographs separately.</p></div><div id="status" class="status" role="status"></div></div>'}
  $('#content').innerHTML=html;
  if(step===5){const accordion=$('#property-details');accordion?.addEventListener('toggle',()=>{if(accordion===$('#property-details'))propertyDetailsOpen=accordion.open});const sharing=$('#recipient-details');sharing?.addEventListener('toggle',()=>{if(sharing===$('#recipient-details'))recipientDetailsOpen=sharing.open})}
- $('#actions').innerHTML=(step>0?btn('← Back','go',step-1,'neutral'):'<span></span>')+'<span class="muted">Step '+(step+1)+' of 6</span>'+(step<5?btn('Continue →','go',step+1,'') :btn('Save editable draft','save-draft','','secondary'));
+ $('#actions').innerHTML=(step>0?btn('← Back','go',step-1,'neutral'):'<span></span>')+'<span class="muted">Step '+(step+1)+' of 6</span>'+(step<5?btn('Continue →','continue-step',step+1,'') :btn('Save editable draft','save-draft','','secondary'));
  $('#guide-img').src=getComputedStyle(document.documentElement).getPropertyValue('--'+guides[step]).trim().replace(/^url\(["']?/,'').replace(/["']?\)$/,'');updateStats();if(step===5)updateReview()
 }
 function go(n){
@@ -28941,6 +28941,23 @@ function go(n){
  step=Math.max(0,Math.min(5,+n));seen.add(step);render();
  // Preserve viewport position; never scroll the panel or its embedding page.
  if(navFocused)$('#progress button[aria-current="step"]')?.focus({preventScroll:true});
+}
+/* Only Continue moves focus and scrolls; other interactions stay in place. */
+function focusContinuedStep(){
+ const panel=$('#panel');
+ if(!panel)return;
+ panel.focus({preventScroll:true});
+ panel.scrollIntoView({block:'start',inline:'nearest',behavior:'auto'});
+ if(!window.parent||window.parent===window)return;
+ // Cross-origin auto-height embeds must scroll the outer page after resizing.
+ window.requestAnimationFrame(()=>{
+  const top=panel.getBoundingClientRect().top+window.scrollY;
+  window.parent.postMessage({type:'qp-crack-form:continue',top:Math.max(0,Math.round(top)),height:formContentHeight()},'*');
+ });
+}
+function formContentHeight(){
+ const body=document.body;
+ return Math.ceil(Math.max(body.offsetHeight,body.getBoundingClientRect().height))+2;
 }
 function updateStats(){const rs=state.cracks;$('#stats').innerHTML='<div class="stat"><span>Crack records</span><b>'+rs.length+'</b></div><div class="stat"><span>Patterns selected</span><b>'+rs.reduce((n,r)=>n+r.patterns.length,0)+'</b></div><div class="stat"><span>Other signs</span><b>'+state.signs.filter(s=>s!=='None noticed').length+'</b></div><div class="stat"><span>Photographs</span><b>'+totalPhotos().length+'</b></div><div class="stat"><span>Steps visited</span><b>'+seen.size+' / 6</b></div>'}
 function photoList(target){return target==='initial'?(c().initialAttachments??=[]):target==='width'?(c().widthAttachments??=[]):target==='crack'?c().attachments:state.attachments}
@@ -29194,7 +29211,7 @@ function validDraft(d){if(!d||d.format!=='qp-crack-draft-v1'||!d.state||!Array.i
 $('#open-draft').onclick=()=>$('#draft-input').click();
 $('#draft-input').addEventListener('change',async e=>{const f=e.target.files[0];if(!f)return;try{const d=JSON.parse(await f.text());if(!validDraft(d))throw Error('Invalid file');if(!confirm('Replace the current report with the saved draft?'))return;state=d.state;propertyDetailsOpen=false;recipientDetailsOpen=false;for(const crack of state.cracks){crack.initialAttachments??=[];crack.widthAttachments??=[];}state.reviewed=false;active=Math.max(0,Math.min(state.cracks.length-1,Number(d.active)||0));seen=new Set((d.seen||[0]).filter(i=>Number.isInteger(i)&&i>=0&&i<6));go(Number(d.step)||0)}catch{alert('This does not appear to be a valid saved draft.')}finally{e.target.value=''}});
 document.addEventListener('click',e=>{const b=e.target.closest('[data-action]');if(!b)return;const action=b.dataset.action,v=b.dataset.value,g=b.dataset.group;switch(action){
- case'go':go(v);return;case'toggle':toggle(g,v);return;case'crack':active=+v;render();return;case'add-crack':state.cracks.push(newCrack());active=state.cracks.length-1;markChanged();go(0);return;case'remove-crack':if(confirm('Remove this crack and its measurements and photos?')){state.cracks.splice(active,1);active=Math.min(active,state.cracks.length-1);markChanged();render()}return;
+ case'go':go(v);return;case'continue-step':go(v);focusContinuedStep();return;case'toggle':toggle(g,v);return;case'crack':active=+v;render();return;case'add-crack':state.cracks.push(newCrack());active=state.cracks.length-1;markChanged();go(0);return;case'remove-crack':if(confirm('Remove this crack and its measurements and photos?')){state.cracks.splice(active,1);active=Math.min(active,state.cracks.length-1);markChanged();render()}return;
  case'add-point':if(c().widthChoices.includes('Not measured')){alert('Deselect “Not measured” before adding measurement points.');return}c().points.push({label:'',width:''});break;case'remove-point':c().points.splice(+v,1);break;case'add-obs':c().observations.push({date:'',width:'',status:'First observation',note:''});break;case'remove-obs':c().observations.splice(+v,1);break;case'remove-photo':photoList(g).splice(+v,1);break;
  case'save-draft':saveDraft();return;case'export':exportReport();return;case'print':printReport();return;case'copy':copyReport();return;case'reset':if(confirm('Start a new report? Unsaved information and photos will be removed from this session.')){state=empty();propertyDetailsOpen=false;recipientDetailsOpen=false;active=0;seen=new Set([0]);go(0)}return;default:return
  }markChanged();render()});
@@ -29207,8 +29224,7 @@ function connectAutoHeight(){
  const requestHeight=()=>{
   if(pending)return;pending=true;
   window.requestAnimationFrame(()=>{
-   pending=false;const body=document.body;
-   const height=Math.ceil(Math.max(body.offsetHeight,body.getBoundingClientRect().height))+2;
+   pending=false;const height=formContentHeight();
    if(height>0&&Math.abs(height-lastHeight)>1){
     lastHeight=height;
     window.parent.postMessage({type:'qp-crack-form:height',height},'*');
